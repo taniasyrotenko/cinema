@@ -1,4 +1,4 @@
-movie_list = [
+r = [
     'Titanic',
     'Avatar',
     'Mr. Bean'
